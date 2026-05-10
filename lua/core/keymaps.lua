@@ -74,11 +74,6 @@ vim.keymap.set({ "n", "x" }, "x", '"_x', { desc = "Delete character without affe
 vim.keymap.set("n", "<Leader>c,", ':term cd %:h && RUSTFLAGS="-Awarnings" cargo run',
 	{ desc = "Run Rust file in terminal", noremap = true, silent = false })
 
--- Run current buffer
-vim.keymap.set("n", "<leader>,", function()
-	require("config.moduls.buffrunner").buffrunner()
-end, { desc = "Run current buffer" })
-
 -- coder
 vim.keymap.set({ "n", "t" }, "<M-0>", function()
 	require("config.moduls.coder").run()
@@ -93,11 +88,7 @@ vim.keymap.set({ "n", "t" }, "<M-8>", function()
 end, { desc = "Toggle runner" })
 
 
--- toggle term
--- vim.keymap.set({ "n", "t" }, "<leader>0", function()
--- 	require("config.toggleterm").toggle()
--- end)
-
+-- toggleterm
 vim.keymap.set({ "n", "t" }, "<M-1>", function()
 	require("config.toggleterm").horizontal()
 end)

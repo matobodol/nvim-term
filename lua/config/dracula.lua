@@ -6,9 +6,8 @@ end
 
 dracula.setup({
 	colors = {
-		bg = "#1B1E31",
-		-- bg = "#22242E", -- default + 1 tingkat lebih gelap
-		-- bg = "#282A36", -- default
+		-- default color: comment field
+		bg = "#25283B",
 		fg = "#F8F8F2",
 		selection = "#44475A",
 		comment = "#6272A4",
@@ -29,8 +28,7 @@ dracula.setup({
 		bright_cyan = "#A4FFFF",
 		bright_white = "#FFFFFF",
 
-		-- menu = "#21222C",
-		menu = "#25283B",
+		menu = "#1B1E31",
 		visual = "#3E4452",
 		gutter_fg = "#4B5263",
 		nontext = "#3B4048",
@@ -48,8 +46,5 @@ dracula.setup({
 	-- set italic comment
 	italic_comment = false, -- default false
 })
-
-
-
 
 vim.cmd.colorscheme("dracula")
