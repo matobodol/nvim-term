@@ -68,5 +68,17 @@ return {
 			})
 			require("config.toggleterm")
 		end,
-	}
+	},
+
+	{
+		"NvChad/nvim-colorizer.lua",
+		config = function()
+			require("colorizer").setup({
+				"*",
+			}, {
+				mode = "background",
+				names = false,
+			})
+		end,
+	},
 }
